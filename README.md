@@ -4,7 +4,7 @@
 
 ## 실행
 
-`busan.html`을 더블클릭하면 열립니다. 코드, 지도, 글꼴이 모두 들어 있어 혼자 걸을 때는 인터넷이 필요 없습니다(약 65 MB, WebGL2 브라우저). 함께 걸을 때만 인터넷에 연결합니다.
+`busan.html`을 더블클릭하면 열립니다. 코드, 지도, 글꼴이 모두 들어 있어 혼자 걸을 때는 인터넷이 필요 없습니다(약 61 MB, WebGL2 브라우저). 함께 걸을 때만 인터넷에 연결합니다.
 
 폴더째 웹에 올릴 때는 `index.html`을 정적 서버로 엽니다.
 
@@ -22,7 +22,7 @@
 | F | 날기 켜기/끄기 (Space 위로, C 아래로) |
 | T / Shift+T, N | 1시간 뒤 / 앞, 낮밤 |
 | H, G | 경적, 불꽃 |
-| J, L, K | 전체 소리, 배경음악, 음성 안내 켜기/끄기 |
+| J, K | 전체 소리, 음성 안내 켜기/끄기 |
 | P, Enter, Y, Z | 함께 걷기·사람 목록, 채팅, 마이크, 손 흔들기 |
 | 1~9, 0, -, = | 광안리, 해운대, 남포동, 감천, 서면, 부산역, 센텀, 광안대교, 용두산, 해동용궁사, 신선대 부두, 황령산 |
 | 터치 | 왼쪽 절반 끌기: 걷기(두 번 탭 후 끌기: 달리기), 오른쪽 절반 끌기: 둘러보기 |
@@ -46,7 +46,6 @@
 - 승용차: Open Robotics(osrf) Gazebo 모델 Prius Hybrid, Hatchback (CC BY 3.0). 색을 바꿀 수 있게 텍스처를 고치고 크기를 조정함
 - 환경음: Blanket에 포함된 녹음을 잘라 반복되게 다듬었습니다. 파도 Luftrum (CC BY), 도시 gezortenplotz (CC BY), 열차 SDLx (CC BY 3.0), 새 kvgarlic (CC0), 바람 felix.blume (CC0), 배 Falcet (CC0), 여름밤 Lisa Redfern (퍼블릭 도메인), 사람들 소리 stephan (퍼블릭 도메인)
 - 효과음: Kenney Impact Sounds, Interface Sounds (CC0)와 합성음
-- 배경음악: 이 프로젝트를 위해 만든 곡 3개. 악기 음원은 VSCO 2 Community Edition (CC0)
 - 여러 명 접속: Trystero (MIT), @noble/secp256k1 (MIT). 전문은 lib/licenses
 - 재질과 하늘: ambientCG, Poly Haven (CC0)
 
