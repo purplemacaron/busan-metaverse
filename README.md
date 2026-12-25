@@ -41,8 +41,8 @@
 - 건물, 도로, 수계, 토지 이용, 상호: Overture Maps Foundation (2026-12-16.0). OpenStreetMap 기여자 데이터를 포함합니다. © OpenStreetMap contributors, Overture Maps Foundation (ODbL / CDLA-Permissive-2.0)
 - 지형 고도: Terrain Tiles (Terrarium, AWS Open Data; SRTM 등)
 - 렌더링: three.js (MIT)
-- 글꼴: fonts/ 안의 OFL 글꼴 19종(쓰는 글자만 추림). 화면과 역 표지는 프리텐다드(Copyright (c) 2021 Kil Hyung-jin)
-- 사람: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft Corporation (MIT)
+- 글꼴: fonts/ 안의 OFL 글꼴 20종(쓰는 글자만 추림). 도로표지판은 Gothic A1. 화면과 역 표지는 프리텐다드(Copyright (c) 2021 Kil Hyung-jin)
+- 사람: Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft Corporation (MIT). 얼굴, 피부, 머리색을 한국인에 맞게 고침
 - 승용차: Open Robotics(osrf) Gazebo 모델 Prius Hybrid, Hatchback (CC BY 3.0). 색을 바꿀 수 있게 텍스처를 고치고 크기를 조정함
 - 환경음: Blanket에 포함된 녹음을 잘라 반복되게 다듬었습니다. 파도 Luftrum (CC BY), 도시 gezortenplotz (CC BY), 열차 SDLx (CC BY 3.0), 새 kvgarlic (CC0), 바람 felix.blume (CC0), 배 Falcet (CC0), 여름밤 Lisa Redfern (퍼블릭 도메인), 사람들 소리 stephan (퍼블릭 도메인)
 - 효과음: Kenney Impact Sounds, Interface Sounds (CC0)와 합성음
