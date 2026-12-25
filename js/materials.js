@@ -2,7 +2,10 @@
 import * as THREE from 'three';
 export const NL = matchMedia('(pointer:coarse)').matches ? 12 : 24; // 한 번에 계산하는 밤 조명 수
 export const U = { uTime: { value: 0 }, uNight: { value: 0 }, uSun: { value: new THREE.Vector3(.5, .6, .4) }, uSunC: { value: new THREE.Color(1, .95, .85) }, uHaze: { value: new THREE.Color(.62, .73, .86) }, uZen: { value: new THREE.Color(.16, .33, .66) }, uFogD: { value: 1 / 21000 }, uTex: { value: null }, uTexN: { value: null }, uSky0: { value: null }, uSky1: { value: null }, uDusk: { value: 0 }, uTexH: { value: null }, uMap: { value: null }, uLoaded: { value: null }, uPortA: { value: Array.from({ length: 6 }, () => new THREE.Vector4(0, -9999, 0, 0)) }, uPortB: { value: Array.from({ length: 6 }, () => new THREE.Vector4(1, 0, 1, 1)) }, uTreeR: { value: 95 }, uCam: { value: new THREE.Vector3() }, uWind: { value: 1 }, uCamP: { value: new THREE.Vector3() }, uLamp: { value: Array.from({ length: NL }, () => new THREE.Vector4(0, -9999, 0, 0)) }, uLampC: { value: Array.from({ length: NL }, () => new THREE.Vector4(1, 1, 1, 0)) }, uLampD: { value: Array.from({ length: NL }, () => new THREE.Vector4(0, 0, 1, 0)) } };
-let PO = -1; export const setRev = r => { PO = r ? 1 : -1; };
+let PO = -1; const ROOM = { uRoomP: { value: new THREE.Vector4(0, 0, 1, 0) }, uRoomR: { value: new THREE.Vector4(1, -1, 0, 0) }, uRoomC: { value: 0 } }; // 들어와 있는 건물 안에는 땅을 그리지 않는다: 원점 x,z,cos,sin / 지역 범위
+export const roomCut = r => { if (!r) { ROOM.uRoomR.value.set(1, -1, 0, 0); ROOM.uRoomC.value = 0; return; } ROOM.uRoomP.value.set(r.x, r.z, r.c, r.s); ROOM.uRoomR.value.set(r.X0, r.X1, -r.d, 0); ROOM.uRoomC.value = 0; };
+export const cutMat = m => { const f = m.onBeforeCompile; m.onBeforeCompile = sh => { f(sh); Object.assign(sh.uniforms, ROOM); sh.fragmentShader = sh.fragmentShader.replace('void main() {', 'uniform vec4 uRoomP,uRoomR; void main() {\n{ vec2 rq=uCamP.xz+vFW.xz-uRoomP.xy; float ru=rq.x*uRoomP.z-rq.y*uRoomP.w, rv=rq.x*uRoomP.w+rq.y*uRoomP.z; if(ru>uRoomR.x&&ru<uRoomR.y&&rv>uRoomR.z&&rv<uRoomR.w) discard; }'); }; return m; };
+export const setRev = r => { PO = r ? 1 : -1; };
 const X0 = -57 * 512, Z0 = -54 * 512, WX = 118 * 512, WZ = 119 * 512;
 const C = THREE.ShaderChunk;
 // ---- 대기 원근
